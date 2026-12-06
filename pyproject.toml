@@ -5,11 +5,12 @@ build-backend = "hatchling.build"
 [project]
 name = "surdum-drums"
 version = "0.1.0"
-description = "A studio of Balkan drums for agents: physically modelled tapan, tarabuka and dajre, no samples. A score in, audio and measurements out."
+description = "An agent-first studio of Balkan drums: physically modelled tapan, tarabuka and dajre, no samples. Any model, any harness: a score in, audio and measurements out."
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "the Surdum Drums authors"}]
-keywords = ["drums", "percussion", "physical modelling", "audio synthesis", "tapan", "darbuka", "agents"]
+keywords = ["drums", "percussion", "physical modelling", "audio synthesis", "tapan", "darbuka", "balkan", "agents", "ai agents",
+            "agent-first", "claude code", "codex", "hermes agent", "openclaw", "opencode"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: MIT License",

@@ -2,22 +2,35 @@
 
 # Surdum Drums
 
-**A studio of Balkan drums for agents: tapan, tarabuka and dajre, solved from physics. No samples.**
+**An agent-first studio of Balkan drums: tapan, tarabuka and dajre, solved from physics. No samples.**
 
 A beech beater swings into a goatskin, the air shut inside the shell shoves back at both heads, a cornel switch whips
 the thin skin on the far side, ten brass zils rattle on their pins, and the sound is whatever falls out of all that
 when it is solved 192,000 times a second.
 
-A score says which stroke, when, and how fast the hand is moving when it lands. The package returns audio and a sheet
-of numbers describing what was played.
-
-It is built for agents first. An agent writes the score, and the studio plays it with a player's hands, in a room,
-through microphones and a mix desk. An agent cannot hear the take, so the studio also measures it and hands back the
-numbers to judge it by. Nothing here is tied to a model or a vendor. It is a command line and a manual, so any agent
-that can run a shell command can play these drums, on whichever model you choose.
+An agent is the player. It writes a score that says which stroke, when, and how fast the hand is moving when it lands.
+The studio plays that score with a human drummer's hands, in a room, through microphones and a mix desk, and returns
+the audio together with a sheet of numbers describing what was played.
 
 There are four drums: the Macedonian **tapan** (davul), the **tarabuka** (darbuka, the goblet drum), the **dajre** (def,
 the frame drum with zils), and a **massive tapan** built twice as big, 104 cm across, whose note sits at 22 Hz.
+
+## Agent-first, with any model in any harness
+
+Surdum Drums was designed for a player that cannot hear, and the rest follows from that.
+
+The whole instrument is a command line and plain JSON, so there is no interface to click through.
+[AGENTS.md](AGENTS.md) is the manual, and it is written to the agent as the player: the loop, every stroke, what a
+human hand can and cannot do, and the idioms of the music. `check` finds every problem in a score before any audio is
+rendered and lists them one per line. `describe` reports a take in numbers, so an agent can judge loudness, density,
+dynamics and clicks without ears. On the same install the same score and seed give the same samples, bit for bit, so
+a change in the sound is always a change the agent made.
+
+It works with any model in any harness. Nothing in the package calls a model, asks for a key or uses the network when
+it runs. If your agent can run a shell command and read what comes back, it can play these drums. That covers Claude
+Code, Codex, Hermes Agent, OpenClaw, OpenCode, Cursor, Gemini CLI, Aider, Cline, Goose, Amp and Pi, and a loop of
+your own, on Claude, GPT, Gemini or an open model run locally. Harnesses that follow the AGENTS.md convention pick the
+manual up by themselves, and [CLAUDE.md](CLAUDE.md) points Claude Code at it.
 
 ## Listen
 
@@ -47,8 +60,8 @@ The first render compiles the solver (a minute or two); after that this one take
 numpy, scipy, numba, soundfile and pyloudnorm come with it. Without uv: `pip install .` and drop the `uv run`.
 Tests: `uv run --extra test pytest` (a few minutes, because they render).
 
-**If you are an agent, whichever model you run on, read [AGENTS.md](AGENTS.md) first.** It is the manual: the loop, the score, what a human hand
-can and cannot do, the idioms of the music, and how to check a take in numbers.
+**If you are an agent, whichever model you run on, read [AGENTS.md](AGENTS.md) first.** It is the manual: the loop,
+the score, what a human hand can and cannot do, the idioms of the music, and how to check a take in numbers.
 
 A score is plain JSON. Times are absolute seconds, `v` is how fast the stick or hand is moving when it lands (m/s):
 
