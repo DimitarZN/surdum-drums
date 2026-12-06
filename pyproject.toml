@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "surdum-drums"
+version = "0.1.0"
+description = "Physically modelled Balkan and Middle Eastern drums (tapan, tarabuka, dajre): no samples, a score in, audio and measurements out."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "the Surdum Drums authors"}]
+keywords = ["drums", "percussion", "physical modelling", "audio synthesis", "tapan", "darbuka", "agents"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Multimedia :: Sound/Audio :: Sound Synthesis",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "numba>=0.58",
+    "soundfile>=0.12",
+    "pyloudnorm>=0.1.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/DimitarZN/surdum-drums"
+Issues = "https://github.com/DimitarZN/surdum-drums/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+surdum-drums = "surdum_drums.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/surdum_drums"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/surdum_drums", "examples/*.json", "examples/*.py", "examples/tracks/*.json", "tests", "README.md", "AGENTS.md", "CLAUDE.md", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

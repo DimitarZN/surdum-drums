@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.uv/
+
+# renders: the example mp3s are the only audio kept
+*.wav
+*.flac
+*.npy
+stems/
+out/

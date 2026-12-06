@@ -1,0 +1,44 @@
+{
+ "seed": 13,
+ "variation": 0.0,
+ "mix": {
+  "master": false,
+  "plate_db": 60
+ },
+ "tail": 1.2,
+ "strokes": [
+  {
+   "t": 0.1,
+   "inst": "darabuka",
+   "stroke": "doum",
+   "v": 4.5
+  },
+  {
+   "t": 1.0,
+   "inst": "darabuka",
+   "stroke": "tek",
+   "v": 5.0,
+   "th": 0.4
+  },
+  {
+   "t": 1.9,
+   "inst": "darabuka",
+   "stroke": "ka",
+   "v": 4.5,
+   "th": 2.6
+  },
+  {
+   "t": 2.8,
+   "inst": "darabuka",
+   "stroke": "slap",
+   "v": 5.0
+  },
+  {
+   "t": 3.7,
+   "inst": "darabuka",
+   "stroke": "ghost",
+   "v": 1.6,
+   "th": 0.4
+  }
+ ]
+}

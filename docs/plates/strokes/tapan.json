@@ -1,0 +1,41 @@
+{
+ "seed": 13,
+ "variation": 0.0,
+ "mix": {
+  "master": false,
+  "plate_db": 60
+ },
+ "tail": 1.2,
+ "strokes": [
+  {
+   "t": 0.1,
+   "inst": "tapan",
+   "stroke": "kukuda",
+   "v": 8.0
+  },
+  {
+   "t": 1.4,
+   "inst": "tapan",
+   "stroke": "kukuda_dead",
+   "v": 7.0
+  },
+  {
+   "t": 2.7,
+   "inst": "tapan",
+   "stroke": "prachka",
+   "v": 10.0
+  },
+  {
+   "t": 4.0,
+   "inst": "tapan",
+   "stroke": "prachka_tip",
+   "v": 2.5
+  },
+  {
+   "t": 5.3,
+   "inst": "tapan",
+   "stroke": "prachka_buzz",
+   "v": 8.0
+  }
+ ]
+}

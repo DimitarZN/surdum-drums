@@ -1,0 +1,17 @@
+{
+ "seed": 1,
+ "variation": 1.0,
+ "strokes": [
+  {
+   "t": 0.05,
+   "inst": "massive",
+   "stroke": "kukuda",
+   "v": 8.0
+  }
+ ],
+ "tail": 4.0,
+ "mix": {
+  "plate_db": 18
+ },
+ "title": "massive tapan: one stroke, ringing out"
+}
