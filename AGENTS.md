@@ -1,7 +1,8 @@
 # Playing these drums: a guide for agents
 
 You cannot hear what you play. This guide is how to play these drums well anyway: what each stroke is, what a human
-player can and cannot do, the idioms of the music they come from, and how to check your own work in numbers.
+player can and cannot do, the idioms of the music they come from, and how to check your own work in numbers. It
+assumes nothing about which agent or model you are, only that you can run a command and read its output.
 
 ## The loop
 

@@ -4,7 +4,8 @@
 ![Tab. IV: Lesnoto Under](../../docs/plates/tab-4-lesnoto-under.jpg)
 ![Tab. V: Three masters trading](../../docs/plates/tab-5-three-masters.jpg)
 
-Four one-minute pieces played on these drums: tapan, massive tapan, tarabuka and dajre, human variation at 1.
+Four one-minute pieces played on these drums: tapan, massive tapan, tarabuka and dajre, human variation at 1. Each
+was written by an agent as a score and checked in numbers, the way AGENTS.md describes.
 
 | piece | what it is | mp3 |
 |---|---|---|

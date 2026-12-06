@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "surdum-drums"
 version = "0.1.0"
-description = "Physically modelled Balkan and Middle Eastern drums (tapan, tarabuka, dajre): no samples, a score in, audio and measurements out."
+description = "A studio of Balkan drums for agents: physically modelled tapan, tarabuka and dajre, no samples. A score in, audio and measurements out."
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "the Surdum Drums authors"}]

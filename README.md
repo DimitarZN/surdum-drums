@@ -2,7 +2,7 @@
 
 # Surdum Drums
 
-**Tapan, tarabuka and dajre, solved from physics. No samples.**
+**A studio of Balkan drums for agents: tapan, tarabuka and dajre, solved from physics. No samples.**
 
 A beech beater swings into a goatskin, the air shut inside the shell shoves back at both heads, a cornel switch whips
 the thin skin on the far side, ten brass zils rattle on their pins, and the sound is whatever falls out of all that
@@ -10,6 +10,11 @@ when it is solved 192,000 times a second.
 
 A score says which stroke, when, and how fast the hand is moving when it lands. The package returns audio and a sheet
 of numbers describing what was played.
+
+It is built for agents first. An agent writes the score, and the studio plays it with a player's hands, in a room,
+through microphones and a mix desk. An agent cannot hear the take, so the studio also measures it and hands back the
+numbers to judge it by. Nothing here is tied to a model or a vendor. It is a command line and a manual, so any agent
+that can run a shell command can play these drums, on whichever model you choose.
 
 There are four drums: the Macedonian **tapan** (davul), the **tarabuka** (darbuka, the goblet drum), the **dajre** (def,
 the frame drum with zils), and a **massive tapan** built twice as big, 104 cm across, whose note sits at 22 Hz.
@@ -42,7 +47,7 @@ The first render compiles the solver (a minute or two); after that this one take
 numpy, scipy, numba, soundfile and pyloudnorm come with it. Without uv: `pip install .` and drop the `uv run`.
 Tests: `uv run --extra test pytest` (a few minutes, because they render).
 
-**If you are an agent, read [AGENTS.md](AGENTS.md) first.** It is the manual: the loop, the score, what a human hand
+**If you are an agent, whichever model you run on, read [AGENTS.md](AGENTS.md) first.** It is the manual: the loop, the score, what a human hand
 can and cannot do, the idioms of the music, and how to check a take in numbers.
 
 A score is plain JSON. Times are absolute seconds, `v` is how fast the stick or hand is moving when it lands (m/s):
