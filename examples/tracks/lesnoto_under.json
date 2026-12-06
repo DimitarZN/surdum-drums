@@ -2,16 +2,20 @@
 "title":"Lesnoto Under",
 "seed":17,
 "variation":1.0,
+"tapan_voice":"natural",
 "mix":{
 "levels":{
 "massive":5.6,
-"darabuka":15.6,
-"dajre":15.8
+"darabuka":21.9,
+"dajre":22.9
 },
 "hand_tape_db":6.0,
+"tapan_tape_db":6.0,
 "tape_db":3.7,
 "limiter_db":3.4,
-"lufs":-12.6
+"lufs":-12.6,
+"plate_db":60.0,
+"room":"hall"
 },
 "strokes":[
 {

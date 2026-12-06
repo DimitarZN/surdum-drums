@@ -159,7 +159,7 @@ At the physical levels a tarabuka's loudest stroke stands about 18 dB under a ta
 under. That is how the drums stand beside each other in a room, and beside a busy tapan the hand drums are close to
 inaudible. When they have to be heard as players of their own, bring them forward with `levels`. Two of the pieces in
 `examples/tracks` do it fully: `three_masters` and `lesnoto_under` keep the tarabuka 3 to 4 dB under the tapan in
-loudness, the dajre 6 to 8 under and the massive tapan 2 to 3 under, which takes +15 to +20 dB on each hand drum
+loudness, the dajre 6 to 8 under and the massive tapan 3 to 5 under, which takes +15 to +20 dB on each hand drum
 beside the plain tapan and about 7 dB more beside the natural voice with its tape, which is louder at the same level
 (`three_masters.json`: tarabuka +26.9, dajre +26.1, massive +11.1). `teskoto_arc` is led by the tapan and lifts them
 less, tarabuka +16.8 and dajre +13.5, which leaves them 12 and 15 dB under it.
@@ -169,7 +169,7 @@ over the drum's own loudness, where a tapan stroke stands about 15 over its own.
 highest peaks of the mix, the master has to leave room for them, and everything under them comes out quieter:
 `three_masters` on the plain voice with levels alone measured -18.1 LUFS with the tapan's boom 4 dB lower than in the
 finished piece, a tapan that has lost its low end. With `"hand_tape_db": 2, "tape_db": 3.5, "limiter_db": 4,
-"lufs": -13` the same stems come out at -13.5 LUFS with the boom where it belongs. The three track scores carry the
+"lufs": -13` the same stems come out at -13.5 LUFS with the boom where it belongs. The track scores carry the
 keys their mixes use, and `mix` takes all of them (`--hand-tape-db`, `--tapan-tape-db`, `--tape-db`, `--limiter-db`,
 `--lufs`), so they can be tried on a render's stems in seconds. Watch `loudness lufs` and `crest db` in `describe`: a crest near 17 dB on
 a full piece says the peaks belong to spikes and the body is low, 12 to 15 is where the finished pieces sit.
