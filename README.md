@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/cover.jpg" alt="Surdum Drums. Teskoto arc sewn as a border of Macedonian embroidery, one motif for each stroke of the score" width="100%"></p>
+<p align="center"><img src="docs/cover.jpg" alt="Surdum Drums. Teskoto arc sewn as a border of Macedonian embroidery: on the left one motif for each stroke of the score, on the right the same half mirrored" width="100%"></p>
 
 # Surdum Drums
 
@@ -275,7 +275,8 @@ The variation was measured on one or two players per drum, so it is their spread
                         make_examples.py (writes the scores with the compose helpers)
     examples/tracks/    the four one-minute pieces: mp3 and score
     docs/cover.jpg      the picture at the top: Teskoto arc as a border of Macedonian embroidery. Each stroke of the
-                        score leaves a motif on a red cloth whose net and small stars are its own repeat
+                        score leaves a motif on a red cloth whose net and small stars are its own repeat. The left
+                        half is the score around the massive tapan's second stroke, and the right half is its mirror
     docs/plates/        the plates on this page and the script that draws them. Every picture is computed from the
                         drums: Tab. I is the bass skin's own modes, Tab. II is rendered strokes, the rest are scores
     tests/              pytest
