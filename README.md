@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/plates/tab-1-bass-skin.jpg" alt="Surdum Drums. Tab. I: the bass skin of the tapan, its first sixteen figures in sand" width="100%"></p>
+<p align="center"><img src="docs/cover.jpg" alt="Surdum Drums. Teskoto arc sewn as a border of Macedonian embroidery, one motif for each stroke of the score" width="100%"></p>
 
 # Surdum Drums
 
@@ -103,10 +103,12 @@ so each partial in the output can be traced to the geometry that produces it.
 ### The skin
 
 A drumhead is a circular membrane, and a circular membrane can only move in a fixed family of shapes, the Bessel
-modes, in which rings and spokes of the skin stay still while the patches between them heave. The banner at the top
+modes, in which rings and spokes of the skin stay still while the patches between them heave. Tab. I below
 shows sixteen of them for the tapan's bass skin, drawn the way Chladni drew his in 1787, as sand that has slid to
 wherever the surface is not moving. The solver keeps every such shape up to about 4 kHz on the bass skin and 12 kHz on
 the thin one, 7,397 and 14,282 of them, and treats each as a mass on a spring with its own rate of loss.
+
+![Tab. I: the bass skin of the tapan, its first sixteen figures in sand](docs/plates/tab-1-bass-skin.jpg)
 
 The high modes of a perfectly round and even skin are spaced so regularly that a blow bounces between centre and rim
 in step, and the drum pings like a spring. Real hide is uneven in thickness and tension, so every mode here sits a
@@ -272,6 +274,8 @@ The variation was measured on one or two players per drum, so it is their spread
     examples/           three short scores with their mp3s, quick.json, the worked example from AGENTS.md,
                         make_examples.py (writes the scores with the compose helpers)
     examples/tracks/    the four one-minute pieces: mp3 and score
+    docs/cover.jpg      the picture at the top: Teskoto arc as a border of Macedonian embroidery. Each stroke of the
+                        score leaves a motif on a red cloth whose net and small stars are its own repeat
     docs/plates/        the plates on this page and the script that draws them. Every picture is computed from the
                         drums: Tab. I is the bass skin's own modes, Tab. II is rendered strokes, the rest are scores
     tests/              pytest
