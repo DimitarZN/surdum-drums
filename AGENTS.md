@@ -369,7 +369,7 @@ repetition: most alike two hits 0.9902 (at 4.228 and 5.43 s), identical hits: Fa
 octave bands db: 31 Hz -16.3, 63 Hz -0.6, 125 Hz -10.3, 250 Hz -21.4, 500 Hz -22.1, 1 kHz -24.3, 2 kHz -31.0,
                  4 kHz -37.5, 8 kHz -46.3
 ```
-(abridged; it took 9.6 minutes on a busy server)
+(abridged)
 
 **5. Read it.** What the numbers say, read the way you would read them:
 
@@ -394,9 +394,9 @@ Change one of those, render again, and check that the number you meant to move m
 
 ## Speed
 
-The solver is slow: it moves thousands of modes per skin, with contacts resolved inside each sample. Measured on one
-core, already compiled: one second of tapan costs about 23 s of CPU, massive tapan 26 s, dajre 15 s, tarabuka 4 s.
-Each drum is played only from shortly before its own first stroke (a quarter of a second before it, when that stroke
+The solver is slow: it moves thousands of modes per skin, with contacts resolved inside each sample, so a render takes
+many times the length of its audio. The two tapans cost the most, the dajre about two thirds of a tapan and the
+tarabuka about a sixth. Each drum is played only from shortly before its own first stroke (a quarter of a second before it, when that stroke
 comes later than one second into the piece), so a drum that comes in late costs only the time it plays. For the tapan,
 the massive tapan and the tarabuka the samples are the same as a render from the start, to rounding. The dajre's zils
 are the exception: they are still settling on their pins when the first stroke comes, how far they have settled

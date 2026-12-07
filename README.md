@@ -2,7 +2,7 @@
 
 # Surdum Drums
 
-**An agent-first studio of Balkan drums: tapan, tarabuka and dajre, solved from physics. No samples.**
+**An agent-first studio of Balkan drums: tapan, tarabuka and dajre, solved from physics.**
 
 A beech beater swings into a goatskin, the air shut inside the shell shoves back at both heads, a cornel switch whips
 the thin skin on the far side, ten brass zils rattle on their pins, and the sound is whatever falls out of all that
@@ -17,9 +17,7 @@ the frame drum with zils), and a **massive tapan** built twice as big, 104 cm ac
 
 ## Agent-first, with any model in any harness
 
-Surdum Drums was designed for a player that cannot hear, and the rest follows from that.
-
-The whole instrument is a command line and plain JSON, so there is no interface to click through.
+Surdum Drums was designed for a player that cannot hear. The whole instrument is a command line and plain JSON, so there is no interface to click through.
 [AGENTS.md](AGENTS.md) is the manual, and it is written to the agent as the player: the loop, every stroke, what a
 human hand can and cannot do, and the idioms of the music. `check` finds every problem in a score before any audio is
 rendered and lists them one per line. `describe` reports a take in numbers, so an agent can judge loudness, density,
@@ -257,10 +255,8 @@ The dajre lacks the low thump under its skin strokes, its zils sound in the firs
 and its jingle attack is too fast. Above 4.3 m/s the tak jumps about 15 dB for a reason that has not been found, so it
 is capped at 4.2.
 
-Rendering is much slower than real time. On one core of a busy four-core server, with the solver already compiled,
-one second of audio takes about 23 s for the tapan, 26 s for the massive tapan, 15 s for the dajre and 4 s for the
-tarabuka. A one-minute piece for all four drums is about an hour of CPU. The drums are independent until the mix, so
-`--jobs 0` runs them on separate cores and returns the same samples.
+Rendering is offline and much slower than real time. The drums are independent until the mix, so `--jobs 0` runs
+them on separate cores and returns the same samples.
 
 The variation was measured on one or two players per drum, so it is their spread and may not be every player's.
 

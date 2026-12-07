@@ -15,23 +15,15 @@ Every piece here was written as a score by an agent.
 | `omen` | slow and heavy, led by the two tapans on the natural voice, in the hall: a heartbeat of dead strokes, a 7/8 procession with a two-second bar that gains weight, three thunder figures on the massive tapan that close in and harden, a last stroke left to ring | 67 s, -18.6 LUFS |
 
 The four mp3s are this package's own renders of the scores beside them, on the natural tapan in the hall (see "A
-natural tapan in a hall" in AGENTS.md for what those scores set). The first three were made before that voice existed
-and their `levels` were set again for it, so the hand drums stand as far under the tapan as they did.
+natural tapan in a hall" in AGENTS.md for what those scores set).
 
 The `.json` next to each mp3 is the playing as a score for this package: every stroke with its time, speed and spot.
 All four pass `surdum-drums check`. Each score carries the `mix` keys of its mp3: the `levels` of the drums against
-each other, and the tape and limiter settings of its master (see "Mixing" in AGENTS.md). In the first three pieces,
-five strokes written just outside a stroke's checked speed range were brought to the edge of the range, and six dajre
-strokes that landed while the same hand was still inside a roll were left out (three in `teskoto_arc`, three in
-`lesnoto_under`).
+each other, and the tape and limiter settings of its master (see "Mixing" in AGENTS.md).
 
     uv run surdum-drums render examples/tracks/teskoto_arc.json -o out/teskoto_arc.wav --stems out/teskoto_stems --mp3 --jobs 2
 
 Keep the `-o`: without it the wav goes next to the score, and `--mp3` then writes over the mp3 that is kept here.
 
-A one-minute piece with all four drums takes a long time on one core (see "Speed" in the README): about half an hour
-for the tapan alone. The dajre part of `three_masters` on its own (258 strokes, 51 s of audio from its first stroke)
-takes about 16 minutes of CPU and at most 1.5 GB of memory; the dajre is played in parts of at most about 9 s of
-strokes, which keeps its memory near that however long the piece is. Whole, with all four drums and `--jobs 2`, `teskoto_arc` and `three_masters` each took 27 minutes and
-`lesnoto_under`, where the massive tapan plays throughout, 50 minutes, and `omen`, where it does too, 31 minutes, none with more than 3.0 GB of memory, so on a machine with less than 8 GB use `--jobs 1` or `--jobs 2`, as above. Do not commit
-wav files or stems.
+A one-minute piece is a long render (see "Speed" in AGENTS.md), and the two tapans take most of it. With `--jobs 2`,
+as above, none of the four pieces needs more than 3.0 GB of memory. Do not commit wav files or stems.
